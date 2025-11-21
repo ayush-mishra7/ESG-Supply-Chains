@@ -10,9 +10,6 @@ The goal of this project is to simulate how a large enterprise could monitor **s
 
 ![ESG & Supply Chain Risk Command Center](esg_supply_chain_dashboard.png)
 
-> _Screenshot exported from Tableau Public.  
-> Place the image in the project root as `esg_supply_chain_dashboard.png` or update the path accordingly._
-
 ---
 
 ## 📚 Business Context
@@ -351,14 +348,4 @@ Some ideas to extend this project further:
 ## 🧑‍💻 About the Author
 
 **Ayush Mishra**  
-Data Science & Analytics Enthusiast  
-
-- GitHub: [@ayush-mishra7](https://github.com/ayush-mishra7)
-- LinkedIn: *(add your profile link here)*
-
----
-
-## 📄 License
-
-This project is open-sourced under the **MIT License**.  
-Feel free to use it as a template for your own analytics projects, portfolios, or experimentation.
+Data Science & Machine Learning Enthusiast
